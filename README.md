@@ -1,6 +1,8 @@
 # ReelsMakerStudio
 
-A two-person explanation of retrieval-augmented generation in 52 seconds. A fictional museum changes its closing time. Watch what happens when a model retrieves the old guide.
+**Default language:** Roman Hinglish. English-only requires an explicit request. See [language rules](docs/LANGUAGE.md), [pre-production research](docs/RESEARCH.md) and the [complete workflow](docs/WORKFLOW.md).
+
+The existing English demo is a two-person explanation of retrieval-augmented generation in 52 seconds. A fictional museum changes its closing time. Watch what happens when a model retrieves the old guide.
 
 <img src="rag/poster.png" width="216" alt="Why does ChatGPT need RAG? A model faces an unseen guide.">
 
@@ -38,5 +40,31 @@ For assistants without automatic instruction loading, paste this request.
 
 > Read AGENTS.md and docs/AI_GUIDE.md first. Inspect the current implementation, follow the setup checks and produce a reviewed preview for my input. Keep my original media private and report limitations.
 
-## Scope
-This public edition contains the illustrative RAG lesson, reusable components and preview tooling. Keep private jobs, real recordings, internal briefs and credentials outside this repository. Use your own separate working copy for new media.
+
+## Produce a new lesson
+
+This public repository includes intake, local Whisper transcription, Kokoro narration, word alignment, audio processing, Remotion compositions and review tools. The AI assistant performs research, pronunciation review and the creative work of designing a director for a new topic. The CLI cannot browse Instagram or verify that research was actually done.
+
+Start with the Node setup above. Install Python 3.12 with venv, curl and sha256sum on Linux. Model setup downloads public weights, verifies checksums and leaves them outside Git.
+
+```sh
+bash scripts/setup-speech.sh
+.venv/bin/python scripts/studio.py topic "RAG kaise kaam karta hai?"
+.venv/bin/python scripts/studio.py script examples/hinglish.txt
+.venv/bin/python scripts/studio.py voice public/sample.wav
+# Replace this with your own file
+.venv/bin/python scripts/studio.py camera /path/to/talk.mp4
+```
+
+Pick one mode. First intake intentionally stops with “Research pending” and prints the ignored job directory. The assistant reviews the transcript or topic, searches Instagram and Google and fills research.json. See [research procedure](docs/RESEARCH.md). For topics, write script.txt there. For supplied scripts, edit only the job copy if adapting to Hinglish. Use A: and B: lines under 29 seconds. Repeat the same command after research. Use the optional --english switch only on explicit instruction. Generated jobs include transcript.txt, voice.wav, turns.json, aligned.json and captions.srt. For real recordings the original audio and raw transcript stay local, with a Roman display transcript and word timings. Review spellings and check naturalness by ear.
+
+## Repository map
+
+- [Handoff](docs/HANDOFF.md) and [production checklist](docs/QUALITY_CHECKLIST.md)
+- [Reusable animations](docs/ANIMATION_LIBRARY.md), [voice options](docs/VOICE_PROVIDERS.md), [public research](docs/TREND_RESEARCH.md), [measurement template](docs/analytics.csv)
+- scripts/audio.sh optionally denoises, trims pauses and ducks a licensed audio bed. Realign after edits. Do not cut camera audio separately.
+- scripts/board.py and scripts/audit_reel.py are specific to the RAG fixture. Copy and adapt them per lesson. The earlier HTTP example uses npm run preview and npm run wide.
+- [Remotion agent skills](https://github.com/remotion-dev/skills) are optional. Run npx remotion skills add to install the official collection if needed. Project skills live under .agents/skills.
+- [RAG QA](rag/QA.md) documents the historical preview. Rerun tests for any new revision. Python tests use python3 -m unittest discover tests.
+
+Never commit private media, environment files or generated user transcripts. Use the ignored private directory. Review all staged files. Production jobs are separate from the public example fixtures.

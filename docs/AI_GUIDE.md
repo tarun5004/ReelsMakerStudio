@@ -2,6 +2,10 @@
 
 The goal is to teach a technical idea through visible changes that follow speech. The default audience is students and early-career developers. Keep the tone conversational and precise. Use the written benchmark below. The original reference video is unavailable and the owner has replaced it with this brief. Do not request it again.
 
+## Mandatory defaults
+
+Read [Language and voice](LANGUAGE.md), [research](RESEARCH.md) and [workflow](WORKFLOW.md). Use Roman Hinglish unless English-only is explicitly requested. Search Google and Instagram for every new reel. Listen for natural prosody. Do not present a synthetic voice as a real person.
+
 ## Before editing
 
 1. Inspect the working tree, README, scene schema, art and existing test results. Identify the actual requested input, audience and language. State material assumptions rather than asking for an animation plan.

@@ -1,13 +1,15 @@
 {
-  "name": "educational-video-demo",
+  "name": "reels-maker-studio",
   "version": "1.0.0",
-  "description": "",
+  "description": "Hinglish educational video production with Remotion, Whisper and Kokoro",
   "scripts": {
-    "test": "tsc && remotion versions",
+    "test": "tsc && remotion versions && python3 -m unittest discover tests",
     "rag": "bash scripts/render.sh rag",
     "cover": "bash scripts/render.sh cover",
     "smoke": "bash scripts/render.sh smoke",
-    "landscape": "bash scripts/render.sh landscape"
+    "landscape": "bash scripts/render.sh landscape",
+    "preview": "tsc && remotion render src/index.tsx Short preview.mp4 --scale=0.4 --concurrency=1 --browser-executable=/usr/bin/chromium",
+    "wide": "tsc && remotion render src/index.tsx Wide wide.mp4 --scale=0.4 --concurrency=1 --browser-executable=/usr/bin/chromium"
   },
   "keywords": [],
   "author": "",

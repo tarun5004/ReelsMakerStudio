@@ -24,3 +24,10 @@ dist/
 out/
 public/*
 !public/rag.wav
+/model
+/speech
+/.venv
+*.part
+/transcript.txt
+/rag/review.jpg
+/rag/cuts.jpg

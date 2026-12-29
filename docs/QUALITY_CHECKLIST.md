@@ -1,0 +1,4 @@
+# Review before release
+Run python3 scripts/qa.py preview.mp4 wide.mp4 for decode, codec, dimensions, rate, duration drift, peak level, black intervals and board bounds. Then compare speech to the captions, check lip sync and cue timing by ear, inspect opening, transitions and ending in both orientations, check text bounds and contrast, verify claims against cited sources, and review pacing. Re-render and recheck after edits. Automated checks alone cannot certify speech or diagram accuracy.
+
+Use python3 scripts/audit_reel.py out/rag.mp4 for this dialogue. Inspect rag/review.jpg and rag/cuts.jpg. Check that arrows terminate on the model after it moves, that supplementary text stays clear of the character silhouettes and that closing times on both guides match the respective outputs. Do not claim real-world source truth for the fictional hours. Listen to the compound term at 19.7 seconds before release.

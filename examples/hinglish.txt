@@ -1,0 +1,2 @@
+A: Mai tumse kuch kehta hoon. Agar model ko jawab nahi pata, toh kya ho?
+B: Pehle sahi document dekho. Phir uske context se jawab do.

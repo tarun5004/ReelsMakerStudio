@@ -1,0 +1,1 @@
+{"id":"a682be794bdff5d3a4651ba262fd63cbb38a220b34eef6e37ac394908f24bd45","section":"HTTP   /   01","title":"How does a browser get a webpage?","nodes":["Browser","Server"],"events":[{"word":11,"label":"Request","reverse":false},{"word":19,"label":"Response","reverse":true}]}
