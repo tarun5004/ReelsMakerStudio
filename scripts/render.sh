@@ -10,4 +10,5 @@ cover) set -- still src/cover.tsx Cover out/cover.png ;;
 smoke) set -- still src/reel.tsx Rag out/test.png --frame=60 --scale=0.5 ;;
 *) exit 2;;
 esac
-node_modules/.bin/remotion "$@" --browser-executable="$browser" --concurrency=2
+if [[ "$1" == render ]]; then set -- "$@" --concurrency=2; fi
+node_modules/.bin/remotion "$@" --browser-executable="$browser"
