@@ -1,0 +1,1346 @@
+[
+  {
+    "speaker": "A",
+    "text": "Bro, if ChatGPT knows so much, why do developers need RAG?",
+    "start": 0.0,
+    "end": 4.139958333333333,
+    "words": [
+      {
+        "word": "Bro,",
+        "at": 0.0
+      },
+      {
+        "word": "if",
+        "at": 0.58
+      },
+      {
+        "word": "ChatGPT",
+        "at": 0.58
+      },
+      {
+        "word": "knows",
+        "at": 1.56
+      },
+      {
+        "word": "so",
+        "at": 1.86
+      },
+      {
+        "word": "much,",
+        "at": 2.12
+      },
+      {
+        "word": "why",
+        "at": 2.54
+      },
+      {
+        "word": "do",
+        "at": 2.74
+      },
+      {
+        "word": "developers",
+        "at": 2.92
+      },
+      {
+        "word": "need",
+        "at": 3.34
+      },
+      {
+        "word": "RAG?",
+        "at": 3.7
+      }
+    ],
+    "until": 4.289958333333334,
+    "captions": [
+      {
+        "at": 0.0,
+        "end": 0.58,
+        "text": "Bro,"
+      },
+      {
+        "at": 0.58,
+        "end": 2.54,
+        "text": "if ChatGPT knows so much,"
+      },
+      {
+        "at": 2.54,
+        "end": 4.289958333333334,
+        "text": "why do developers need RAG?"
+      }
+    ],
+    "id": 0,
+    "title": "Why use RAG?",
+    "objective": "Establish the missing source",
+    "objects": [
+      "model",
+      "unknown document"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 0.58,
+        "action": "connect model to unknown file",
+        "trigger": "ChatGPT"
+      }
+    ],
+    "transition": "eased reveal",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "B",
+    "text": "Imagine taking an exam. You've studied hard, but one question is about a document you've never seen.",
+    "start": 4.289958333333334,
+    "end": 10.326333333333332,
+    "words": [
+      {
+        "word": "Imagine",
+        "at": 4.289958333333334
+      },
+      {
+        "word": "taking",
+        "at": 4.85
+      },
+      {
+        "word": "an",
+        "at": 5.25
+      },
+      {
+        "word": "exam.",
+        "at": 5.47
+      },
+      {
+        "word": "You've",
+        "at": 6.39
+      },
+      {
+        "word": "studied",
+        "at": 6.65
+      },
+      {
+        "word": "hard,",
+        "at": 6.81
+      },
+      {
+        "word": "but",
+        "at": 7.57
+      },
+      {
+        "word": "one",
+        "at": 7.73
+      },
+      {
+        "word": "question",
+        "at": 7.93
+      },
+      {
+        "word": "is",
+        "at": 8.37
+      },
+      {
+        "word": "about",
+        "at": 8.61
+      },
+      {
+        "word": "a",
+        "at": 8.79
+      },
+      {
+        "word": "document",
+        "at": 8.95
+      },
+      {
+        "word": "you've",
+        "at": 9.33
+      },
+      {
+        "word": "never",
+        "at": 9.65
+      },
+      {
+        "word": "seen.",
+        "at": 9.89
+      }
+    ],
+    "until": 10.476333333333333,
+    "captions": [
+      {
+        "at": 4.289958333333334,
+        "end": 6.39,
+        "text": "Imagine taking an exam."
+      },
+      {
+        "at": 6.39,
+        "end": 7.57,
+        "text": "You've studied hard,"
+      },
+      {
+        "at": 7.57,
+        "end": 8.79,
+        "text": "but one question is about"
+      },
+      {
+        "at": 8.79,
+        "end": 10.476333333333333,
+        "text": "a document you've never seen."
+      }
+    ],
+    "id": 1,
+    "title": "A closed-book exam",
+    "objective": "Distinguish memory from access",
+    "objects": [
+      "student",
+      "book",
+      "museum exam"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 7.93,
+        "action": "reveal exam question",
+        "trigger": "question"
+      }
+    ],
+    "transition": "eased reveal",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "A",
+    "text": "I'd probably guess.",
+    "start": 10.476333333333333,
+    "end": 11.589666666666666,
+    "words": [
+      {
+        "word": "I'd",
+        "at": 10.476333333333333
+      },
+      {
+        "word": "probably",
+        "at": 10.836
+      },
+      {
+        "word": "guess.",
+        "at": 11.056
+      }
+    ],
+    "until": 11.739666666666666,
+    "captions": [
+      {
+        "at": 10.476333333333333,
+        "end": 11.739666666666666,
+        "text": "I'd probably guess."
+      }
+    ],
+    "id": 2,
+    "title": "Take a guess",
+    "objective": "Surface uncertainty",
+    "objects": [
+      "student",
+      "book",
+      "answer"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 11.056,
+        "action": "raise tentative 5 PM",
+        "trigger": "guess."
+      }
+    ],
+    "transition": "retain stage",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "B",
+    "text": "Exactly. A model can give a confident answer even when it's missing key information.",
+    "start": 11.739666666666666,
+    "end": 16.977541666666667,
+    "words": [
+      {
+        "word": "Exactly.",
+        "at": 11.739666666666666
+      },
+      {
+        "word": "A",
+        "at": 12.9
+      },
+      {
+        "word": "model",
+        "at": 13.02
+      },
+      {
+        "word": "can",
+        "at": 13.32
+      },
+      {
+        "word": "give",
+        "at": 13.56
+      },
+      {
+        "word": "a",
+        "at": 13.78
+      },
+      {
+        "word": "confident",
+        "at": 14.0
+      },
+      {
+        "word": "answer",
+        "at": 14.3
+      },
+      {
+        "word": "even",
+        "at": 14.92
+      },
+      {
+        "word": "when",
+        "at": 15.4
+      },
+      {
+        "word": "it's",
+        "at": 15.58
+      },
+      {
+        "word": "missing",
+        "at": 15.74
+      },
+      {
+        "word": "key",
+        "at": 16.02
+      },
+      {
+        "word": "information.",
+        "at": 16.32
+      }
+    ],
+    "until": 17.127541666666666,
+    "captions": [
+      {
+        "at": 11.739666666666666,
+        "end": 12.9,
+        "text": "Exactly."
+      },
+      {
+        "at": 12.9,
+        "end": 14.0,
+        "text": "A model can give a"
+      },
+      {
+        "at": 14.0,
+        "end": 15.74,
+        "text": "confident answer even when it's"
+      },
+      {
+        "at": 15.74,
+        "end": 17.127541666666666,
+        "text": "missing key information."
+      }
+    ],
+    "id": 3,
+    "title": "Confidence \u2260 evidence",
+    "objective": "Separate confidence from correctness",
+    "objects": [
+      "guess",
+      "evidence status"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 14.0,
+        "action": "replace question mark with period",
+        "trigger": "confident"
+      }
+    ],
+    "transition": "retain stage",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "A",
+    "text": "So how does RAG help?",
+    "start": 17.127541666666666,
+    "end": 18.319916666666668,
+    "words": [
+      {
+        "word": "So",
+        "at": 17.127541666666666
+      },
+      {
+        "word": "how",
+        "at": 17.308
+      },
+      {
+        "word": "does",
+        "at": 17.448
+      },
+      {
+        "word": "RAG",
+        "at": 17.628
+      },
+      {
+        "word": "help?",
+        "at": 18.008
+      }
+    ],
+    "until": 18.469916666666666,
+    "captions": [
+      {
+        "at": 17.127541666666666,
+        "end": 18.469916666666666,
+        "text": "So how does RAG help?"
+      }
+    ],
+    "id": 4,
+    "title": "What changes?",
+    "objective": "Move from memory to lookup",
+    "objects": [
+      "closed book",
+      "search lens"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 17.628,
+        "action": "bring lens into focus",
+        "trigger": "RAG"
+      }
+    ],
+    "transition": "eased reveal",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "B",
+    "text": "RAG stands for retrieval-augmented generation. It finds relevant information outside the model, instead of relying only on what it learned during training.",
+    "start": 18.469916666666666,
+    "end": 28.340125,
+    "words": [
+      {
+        "word": "RAG",
+        "at": 18.469916666666666
+      },
+      {
+        "word": "stands",
+        "at": 18.97
+      },
+      {
+        "word": "for",
+        "at": 19.33
+      },
+      {
+        "word": "retrieval-augmented",
+        "at": 19.67
+      },
+      {
+        "word": "generation.",
+        "at": 20.93
+      },
+      {
+        "word": "It",
+        "at": 22.31
+      },
+      {
+        "word": "finds",
+        "at": 22.37
+      },
+      {
+        "word": "relevant",
+        "at": 22.65
+      },
+      {
+        "word": "information",
+        "at": 23.17
+      },
+      {
+        "word": "outside",
+        "at": 23.79
+      },
+      {
+        "word": "the",
+        "at": 24.53
+      },
+      {
+        "word": "model,",
+        "at": 24.69
+      },
+      {
+        "word": "instead",
+        "at": 25.63
+      },
+      {
+        "word": "of",
+        "at": 25.77
+      },
+      {
+        "word": "relying",
+        "at": 25.95
+      },
+      {
+        "word": "only",
+        "at": 26.27
+      },
+      {
+        "word": "on",
+        "at": 26.75
+      },
+      {
+        "word": "what",
+        "at": 26.95
+      },
+      {
+        "word": "it",
+        "at": 27.07
+      },
+      {
+        "word": "learned",
+        "at": 27.19
+      },
+      {
+        "word": "during",
+        "at": 27.53
+      },
+      {
+        "word": "training.",
+        "at": 27.81
+      }
+    ],
+    "until": 28.490125,
+    "captions": [
+      {
+        "at": 18.469916666666666,
+        "end": 19.67,
+        "text": "RAG stands for"
+      },
+      {
+        "at": 19.67,
+        "end": 22.31,
+        "text": "retrieval-augmented generation."
+      },
+      {
+        "at": 22.31,
+        "end": 23.79,
+        "text": "It finds relevant information"
+      },
+      {
+        "at": 23.79,
+        "end": 25.63,
+        "text": "outside the model,"
+      },
+      {
+        "at": 25.63,
+        "end": 26.95,
+        "text": "instead of relying only on"
+      },
+      {
+        "at": 26.95,
+        "end": 27.53,
+        "text": "what it learned"
+      },
+      {
+        "at": 27.53,
+        "end": 28.490125,
+        "text": "during training."
+      }
+    ],
+    "id": 5,
+    "title": "RAG",
+    "objective": "Explain retrieval-augmented generation",
+    "objects": [
+      "definition",
+      "external guides"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 19.67,
+        "action": "unfold definition",
+        "trigger": "retrieval-augmented"
+      },
+      {
+        "at": 22.37,
+        "action": "search external guides",
+        "trigger": "finds"
+      }
+    ],
+    "transition": "eased reveal",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "A",
+    "text": "Like an open-book exam?",
+    "start": 28.490125,
+    "end": 29.824333333333332,
+    "words": [
+      {
+        "word": "Like",
+        "at": 28.490125
+      },
+      {
+        "word": "an",
+        "at": 28.71
+      },
+      {
+        "word": "open-book",
+        "at": 28.89
+      },
+      {
+        "word": "exam?",
+        "at": 29.29
+      }
+    ],
+    "until": 29.974333333333334,
+    "captions": [
+      {
+        "at": 28.490125,
+        "end": 29.974333333333334,
+        "text": "Like an open-book exam?"
+      }
+    ],
+    "id": 6,
+    "title": "Open-book exam",
+    "objective": "Give access to a source",
+    "objects": [
+      "book",
+      "museum guide"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 28.89,
+        "action": "open cover",
+        "trigger": "open-book"
+      }
+    ],
+    "transition": "retain stage",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "B",
+    "text": "Exactly. Your question helps find relevant documents. The system sends useful passages along with your question to the language model.",
+    "start": 29.974333333333334,
+    "end": 38.412333333333336,
+    "words": [
+      {
+        "word": "Exactly.",
+        "at": 29.974333333333334
+      },
+      {
+        "word": "Your",
+        "at": 30.994
+      },
+      {
+        "word": "question",
+        "at": 31.154
+      },
+      {
+        "word": "helps",
+        "at": 31.574
+      },
+      {
+        "word": "find",
+        "at": 31.894
+      },
+      {
+        "word": "relevant",
+        "at": 32.314
+      },
+      {
+        "word": "documents.",
+        "at": 32.714
+      },
+      {
+        "word": "The",
+        "at": 34.054
+      },
+      {
+        "word": "system",
+        "at": 34.154
+      },
+      {
+        "word": "sends",
+        "at": 34.514
+      },
+      {
+        "word": "useful",
+        "at": 34.914
+      },
+      {
+        "word": "passages",
+        "at": 35.294
+      },
+      {
+        "word": "along",
+        "at": 35.934
+      },
+      {
+        "word": "with",
+        "at": 36.614
+      },
+      {
+        "word": "your",
+        "at": 36.854
+      },
+      {
+        "word": "question",
+        "at": 36.934
+      },
+      {
+        "word": "to",
+        "at": 37.354
+      },
+      {
+        "word": "the",
+        "at": 37.594
+      },
+      {
+        "word": "language",
+        "at": 37.654
+      },
+      {
+        "word": "model.",
+        "at": 37.934
+      }
+    ],
+    "until": 38.562333333333335,
+    "captions": [
+      {
+        "at": 29.974333333333334,
+        "end": 30.994,
+        "text": "Exactly."
+      },
+      {
+        "at": 30.994,
+        "end": 32.314,
+        "text": "Your question helps find"
+      },
+      {
+        "at": 32.314,
+        "end": 34.054,
+        "text": "relevant documents."
+      },
+      {
+        "at": 34.054,
+        "end": 35.294,
+        "text": "The system sends useful"
+      },
+      {
+        "at": 35.294,
+        "end": 36.934,
+        "text": "passages along with your"
+      },
+      {
+        "at": 36.934,
+        "end": 38.562333333333335,
+        "text": "question to the language model."
+      }
+    ],
+    "id": 7,
+    "title": "Find the right page",
+    "objective": "Select and combine evidence",
+    "objects": [
+      "question",
+      "guides",
+      "passage",
+      "model"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 31.154,
+        "action": "route question to guides",
+        "trigger": "question"
+      },
+      {
+        "at": 32.714,
+        "action": "select current guide",
+        "trigger": "documents."
+      },
+      {
+        "at": 35.294,
+        "action": "extract passage",
+        "trigger": "passages"
+      },
+      {
+        "at": 36.934,
+        "action": "merge question",
+        "trigger": "question"
+      },
+      {
+        "at": 37.934,
+        "action": "show model",
+        "trigger": "model."
+      }
+    ],
+    "transition": "eased reveal",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "A",
+    "text": "And it uses those passages to answer?",
+    "start": 38.562333333333335,
+    "end": 40.537708333333335,
+    "words": [
+      {
+        "word": "And",
+        "at": 38.562333333333335
+      },
+      {
+        "word": "it",
+        "at": 38.742
+      },
+      {
+        "word": "uses",
+        "at": 38.862
+      },
+      {
+        "word": "those",
+        "at": 39.062
+      },
+      {
+        "word": "passages",
+        "at": 39.362
+      },
+      {
+        "word": "to",
+        "at": 39.802
+      },
+      {
+        "word": "answer?",
+        "at": 40.062
+      }
+    ],
+    "until": 40.68770833333333,
+    "captions": [
+      {
+        "at": 38.562333333333335,
+        "end": 39.802,
+        "text": "And it uses those passages"
+      },
+      {
+        "at": 39.802,
+        "end": 40.68770833333333,
+        "text": "to answer?"
+      }
+    ],
+    "id": 8,
+    "title": "From text to answer",
+    "objective": "Show passage and question together",
+    "objects": [
+      "prompt",
+      "model",
+      "answer"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 39.362,
+        "action": "send combined input to model",
+        "trigger": "passages"
+      }
+    ],
+    "transition": "retain stage",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "B",
+    "text": "Right. That can help ground the answer without retraining the model.",
+    "start": 40.68770833333333,
+    "end": 44.17570833333333,
+    "words": [
+      {
+        "word": "Right.",
+        "at": 40.68770833333333
+      },
+      {
+        "word": "That",
+        "at": 41.508
+      },
+      {
+        "word": "can",
+        "at": 41.508
+      },
+      {
+        "word": "help",
+        "at": 41.688
+      },
+      {
+        "word": "ground",
+        "at": 41.908
+      },
+      {
+        "word": "the",
+        "at": 42.168
+      },
+      {
+        "word": "answer",
+        "at": 42.388
+      },
+      {
+        "word": "without",
+        "at": 42.748
+      },
+      {
+        "word": "retraining",
+        "at": 43.128
+      },
+      {
+        "word": "the",
+        "at": 43.628
+      },
+      {
+        "word": "model.",
+        "at": 43.788
+      }
+    ],
+    "until": 44.32570833333333,
+    "captions": [
+      {
+        "at": 40.68770833333333,
+        "end": 41.508,
+        "text": "Right."
+      },
+      {
+        "at": 41.508,
+        "end": 42.388,
+        "text": "That can help ground the"
+      },
+      {
+        "at": 42.388,
+        "end": 43.628,
+        "text": "answer without retraining"
+      },
+      {
+        "at": 43.628,
+        "end": 44.32570833333333,
+        "text": "the model."
+      }
+    ],
+    "id": 9,
+    "title": "Grounded in a source",
+    "objective": "Link output to the source",
+    "objects": [
+      "museum guide",
+      "answer"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 41.908,
+        "action": "highlight source match",
+        "trigger": "ground"
+      }
+    ],
+    "transition": "retain stage",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "A",
+    "text": "So it's more reliable?",
+    "start": 44.32570833333333,
+    "end": 45.45379166666667,
+    "words": [
+      {
+        "word": "So",
+        "at": 44.32570833333333
+      },
+      {
+        "word": "it's",
+        "at": 44.506
+      },
+      {
+        "word": "more",
+        "at": 44.666
+      },
+      {
+        "word": "reliable?",
+        "at": 44.786
+      }
+    ],
+    "until": 45.603791666666666,
+    "captions": [
+      {
+        "at": 44.32570833333333,
+        "end": 45.603791666666666,
+        "text": "So it's more reliable?"
+      }
+    ],
+    "id": 10,
+    "title": "Always reliable?",
+    "objective": "Challenge the guarantee",
+    "objects": [
+      "answer",
+      "question mark"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 44.786,
+        "action": "question result",
+        "trigger": "reliable?"
+      }
+    ],
+    "transition": "retain stage",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  },
+  {
+    "speaker": "B",
+    "text": "Potentially. Retrieve the wrong document, and the answer can still be wrong. Good retrieval matters.",
+    "start": 45.603791666666666,
+    "end": 51.467625,
+    "words": [
+      {
+        "word": "Potentially.",
+        "at": 45.603791666666666
+      },
+      {
+        "word": "Retrieve",
+        "at": 46.744
+      },
+      {
+        "word": "the",
+        "at": 47.164
+      },
+      {
+        "word": "wrong",
+        "at": 47.304
+      },
+      {
+        "word": "document,",
+        "at": 47.564
+      },
+      {
+        "word": "and",
+        "at": 48.304
+      },
+      {
+        "word": "the",
+        "at": 48.384
+      },
+      {
+        "word": "answer",
+        "at": 48.544
+      },
+      {
+        "word": "can",
+        "at": 48.804
+      },
+      {
+        "word": "still",
+        "at": 49.084
+      },
+      {
+        "word": "be",
+        "at": 49.244
+      },
+      {
+        "word": "wrong.",
+        "at": 49.444
+      },
+      {
+        "word": "Good",
+        "at": 50.204
+      },
+      {
+        "word": "retrieval",
+        "at": 50.404
+      },
+      {
+        "word": "matters.",
+        "at": 50.884
+      }
+    ],
+    "until": 52.117625,
+    "captions": [
+      {
+        "at": 45.603791666666666,
+        "end": 46.744,
+        "text": "Potentially."
+      },
+      {
+        "at": 46.744,
+        "end": 48.304,
+        "text": "Retrieve the wrong document,"
+      },
+      {
+        "at": 48.304,
+        "end": 49.244,
+        "text": "and the answer can still"
+      },
+      {
+        "at": 49.244,
+        "end": 50.204,
+        "text": "be wrong."
+      },
+      {
+        "at": 50.204,
+        "end": 52.117625,
+        "text": "Good retrieval matters."
+      }
+    ],
+    "id": 11,
+    "title": "The wrong guide",
+    "objective": "Illustrate stale context and recap",
+    "objects": [
+      "old guide",
+      "wrong answer",
+      "pipeline"
+    ],
+    "positions": {
+      "stage": [
+        260,
+        400
+      ],
+      "speakerA": [
+        140,
+        651
+      ],
+      "speakerB": [
+        380,
+        651
+      ],
+      "captions": [
+        256,
+        757
+      ]
+    },
+    "actions": [
+      {
+        "at": 47.304,
+        "action": "switch to old edition",
+        "trigger": "wrong"
+      },
+      {
+        "at": 48.544,
+        "action": "show possible error",
+        "trigger": "answer"
+      },
+      {
+        "at": 50.204,
+        "action": "summarize pipeline",
+        "trigger": "Good"
+      }
+    ],
+    "transition": "eased reveal",
+    "references": [
+      "https://arxiv.org/abs/2005.11401",
+      "https://platform.openai.com/docs/guides/retrieval"
+    ]
+  }
+]

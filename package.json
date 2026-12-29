@@ -1,0 +1,25 @@
+{
+  "name": "educational-video-demo",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "tsc && remotion versions",
+    "rag": "bash scripts/render.sh rag",
+    "cover": "bash scripts/render.sh cover",
+    "smoke": "bash scripts/render.sh smoke",
+    "landscape": "bash scripts/render.sh landscape"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "4.0.552",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.552",
+    "typescript": "5.9.3"
+  },
+  "private": true
+}

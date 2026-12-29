@@ -1,0 +1,12 @@
+A: Bro, if ChatGPT knows so much, why do developers need RAG?
+B: Imagine taking an exam. You've studied hard, but one question is about a document you've never seen.
+A: I'd probably guess.
+B: Exactly. A model can give a confident answer even when it's missing key information.
+A: So how does RAG help?
+B: RAG stands for retrieval-augmented generation. It finds relevant information outside the model, instead of relying only on what it learned during training.
+A: Like an open-book exam?
+B: Exactly. Your question helps find relevant documents. The system sends useful passages along with your question to the language model.
+A: And it uses those passages to answer?
+B: Right. That can help ground the answer without retraining the model.
+A: So it's more reliable?
+B: Potentially. Retrieve the wrong document, and the answer can still be wrong. Good retrieval matters.

@@ -1,0 +1,3 @@
+# Dialogue timeline
+src/scenes.json is ordered by start in seconds, with exclusive until including the following pause. end marks the speech cut. Each id identifies a speaker turn. text is the transcription. words contain word and at, constrained by Whisper alignment against the known English line. captions contain at, end and text. speaker is A or B.
+title, objective, objects, positions (logical SVG anchors), transition, actions (trigger word, absolute at, action) and references communicate the editorial plan. Component geometry lives in reel.tsx and art.tsx. Render frame time is frame divided by 30. The RAG director depends on this scene order. Author a new board and director for a different script. Never substitute arbitrary lines into the museum sequence.

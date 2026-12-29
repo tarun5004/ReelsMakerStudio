@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:00,580
+Bro,
+
+2
+00:00:00,580 --> 00:00:02,540
+if ChatGPT knows so much,
+
+3
+00:00:02,540 --> 00:00:04,290
+why do developers need RAG?
+
+4
+00:00:04,290 --> 00:00:06,390
+Imagine taking an exam.
+
+5
+00:00:06,390 --> 00:00:07,570
+You've studied hard,
+
+6
+00:00:07,570 --> 00:00:08,790
+but one question is about
+
+7
+00:00:08,790 --> 00:00:10,476
+a document you've never seen.
+
+8
+00:00:10,476 --> 00:00:11,740
+I'd probably guess.
+
+9
+00:00:11,740 --> 00:00:12,900
+Exactly.
+
+10
+00:00:12,900 --> 00:00:14,000
+A model can give a
+
+11
+00:00:14,000 --> 00:00:15,740
+confident answer even when it's
+
+12
+00:00:15,740 --> 00:00:17,128
+missing key information.
+
+13
+00:00:17,128 --> 00:00:18,470
+So how does RAG help?
+
+14
+00:00:18,470 --> 00:00:19,670
+RAG stands for
+
+15
+00:00:19,670 --> 00:00:22,310
+retrieval-augmented generation.
+
+16
+00:00:22,310 --> 00:00:23,790
+It finds relevant information
+
+17
+00:00:23,790 --> 00:00:25,630
+outside the model,
+
+18
+00:00:25,630 --> 00:00:26,950
+instead of relying only on
+
+19
+00:00:26,950 --> 00:00:27,530
+what it learned
+
+20
+00:00:27,530 --> 00:00:28,490
+during training.
+
+21
+00:00:28,490 --> 00:00:29,974
+Like an open-book exam?
+
+22
+00:00:29,974 --> 00:00:30,994
+Exactly.
+
+23
+00:00:30,994 --> 00:00:32,314
+Your question helps find
+
+24
+00:00:32,314 --> 00:00:34,054
+relevant documents.
+
+25
+00:00:34,054 --> 00:00:35,294
+The system sends useful
+
+26
+00:00:35,294 --> 00:00:36,934
+passages along with your
+
+27
+00:00:36,934 --> 00:00:38,562
+question to the language model.
+
+28
+00:00:38,562 --> 00:00:39,802
+And it uses those passages
+
+29
+00:00:39,802 --> 00:00:40,688
+to answer?
+
+30
+00:00:40,688 --> 00:00:41,508
+Right.
+
+31
+00:00:41,508 --> 00:00:42,388
+That can help ground the
+
+32
+00:00:42,388 --> 00:00:43,628
+answer without retraining
+
+33
+00:00:43,628 --> 00:00:44,326
+the model.
+
+34
+00:00:44,326 --> 00:00:45,604
+So it's more reliable?
+
+35
+00:00:45,604 --> 00:00:46,744
+Potentially.
+
+36
+00:00:46,744 --> 00:00:48,304
+Retrieve the wrong document,
+
+37
+00:00:48,304 --> 00:00:49,244
+and the answer can still
+
+38
+00:00:49,244 --> 00:00:50,204
+be wrong.
+
+39
+00:00:50,204 --> 00:00:52,118
+Good retrieval matters.
