@@ -6,6 +6,10 @@ The existing English demo is a two-person explanation of retrieval-augmented gen
 
 <img src="rag/poster.png" width="216" alt="Why does ChatGPT need RAG? A model faces an unseen guide.">
 
+## Start a new reel
+
+Start new reel jobs with [the voice-only motion skill](.agents/skills/voice-only-motion-reels/SKILL.md). It contains the default shot-list format, production rules and release checks. Give the assistant this repository and a topic, script or voice recording. For uploaded clips, the default is original speech with newly created visuals. The existing demo below illustrates a separate supported format.
+
 ## Render the included example
 
 Use Linux with Node 24, npm, Python 3.12, Chromium on PATH, FFmpeg and ffprobe. From a fresh checkout run

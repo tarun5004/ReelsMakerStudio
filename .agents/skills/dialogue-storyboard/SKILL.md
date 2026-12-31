@@ -3,6 +3,8 @@ name: dialogue-storyboard
 description: Turn an uploaded voice or video into a timed, demonstrable visual explanation and review it on mute.
 ---
 
+For new reel jobs, follow the [voice-only motion skill](../voice-only-motion-reels/SKILL.md) for audio extraction, original visuals, motion planning and release checks.
+
 ## Analyse the recording
 
 Inspect duration, aspect ratio, speaker changes, source captions and visible demonstrations. Listen to the original audio. Record the start and end of each change of subject. Compare a doubtful transcription with the source frame and the recording. Keep the recorded voice. English dialogue gets English captions. For Hindi and Hinglish, use Roman script for new captions. Preserve product names.

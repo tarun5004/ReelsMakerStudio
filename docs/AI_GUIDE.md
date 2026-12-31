@@ -4,7 +4,7 @@ The goal is to teach a technical idea through visible changes that follow speech
 
 ## Mandatory defaults
 
-Read [Language and voice](LANGUAGE.md), [research](RESEARCH.md) and [workflow](WORKFLOW.md). Use Roman Hinglish unless English-only is explicitly requested. Search Google and Instagram for every new reel. Listen for natural prosody. Do not present a synthetic voice as a real person.
+Read [Language and voice](LANGUAGE.md), [research](RESEARCH.md) and [workflow](WORKFLOW.md). Use Roman Hinglish unless English-only is explicitly requested. Use the [voice-only motion skill](../.agents/skills/voice-only-motion-reels/SKILL.md). Start with supplied references and search only for unresolved gaps or requested research. Listen for natural prosody. Do not present a synthetic voice as a real person.
 
 ## Before editing
 
