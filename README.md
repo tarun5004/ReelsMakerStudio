@@ -1,74 +1,106 @@
 # ReelsMakerStudio
 
-**Default language:** Roman Hinglish. English-only requires an explicit request. See [language rules](docs/LANGUAGE.md), [pre-production research](docs/RESEARCH.md) and the [complete workflow](docs/WORKFLOW.md).
+![ReelsMakerStudio. Turn a voice note into an animated reel. The workflow goes from input to storyboard to reel.](docs/readme/studio-banner.png)
 
-The existing English demo is a two-person explanation of retrieval-augmented generation in 52 seconds. A fictional museum changes its closing time. Watch what happens when a model retrieves the old guide.
+Make short animated explainers with Codex or Claude Code. Open this repo in your coding assistant, give it a voice note, video, script or topic, and paste the prompt below. The assistant uses the studio instructions to plan the shots, make original visuals, render the reel and check the result.
 
-<img src="rag/poster.png" width="216" alt="Why does ChatGPT need RAG? A model faces an unseen guide.">
+**[Make your first reel](#make-your-first-reel)** · **[See example reels](#see-example-reels)** · **[Run it locally](#run-it-locally)**
 
-## Start a new reel
+## Make your first reel
 
-Start new reel jobs with [the voice-only motion skill](.agents/skills/voice-only-motion-reels/SKILL.md). It contains the default shot-list format, production rules and release checks. Give the assistant this repository and a topic, script or voice recording. For uploaded clips, the default is original speech with newly created visuals. The existing demo below illustrates a separate supported format.
+1. **Open this repo** in Codex or Claude Code. Give the assistant access to a workspace where it can run commands and save files.
+2. **Add your input.** Attach one voice note or video, or paste your script or topic. A reference clip is optional. If you attach one, tell the assistant which file is the narration source and which is the style reference.
+3. **Paste this prompt.** Add any preferences for duration, language, captions or branding.
 
-## Render the included example
+~~~text
+Read AGENTS.md and the voice-only motion skill it links to.
+Make a 9:16 reel from my input. Follow my reference for pacing, lighting and
+camera movement. Create original objects and animate them on the spoken cues.
 
-Use Linux with Node 24, npm, Python 3.12, Chromium on PATH, FFmpeg and ffprobe. From a fresh checkout run
+If I attach a production video or voice note, use its original spoken voice.
+Keep the source visuals out of the reel. If I give you a script or topic,
+prepare the narration and use the repo's language defaults unless I specify it.
 
-```sh
+Set up the tools available in this workspace. Preview the opening and the
+hardest transition first. Check the reel on mute for clarity, then with sound
+for timing. Render the final MP4, make a matching cover and give me private
+download links. Report any blocked step or rendering fallback.
+~~~
+
+| What you give it | What the assistant builds |
+| --- | --- |
+| Voice note or video | A visual explanation timed to your original voice |
+| Script or topic | Narration and a scene plan, then an animated reel |
+| Optional style reference | Original visuals informed by its motion, lighting and pacing |
+
+For example, when the narration says **“open the floor plan,”** the file should open and the camera should move toward the wall being discussed. The viewer should be able to follow the action on mute.
+
+> [!TIP]
+> Try **“30 seconds · plain English · captions off · dark studio lighting”** at the end of the prompt. The repo defaults to Roman Hinglish for new writing and keeps the source language of uploaded speech.
+
+## See example reels
+
+These two clips come from the runnable demos in this repo. They show 2D diagrams and timed reveals. The studio guide also covers how to plan original 3D shots.
+
+| Retrieval-augmented generation | How a web request works |
+| --- | --- |
+| <a href="docs/readme/rag-demo.mp4"><img src="docs/readme/rag-cover.jpg" width="216" alt="RAG explainer preview"></a> | <a href="docs/readme/http-demo.mp4"><img src="docs/readme/http-cover.jpg" width="216" alt="HTTP explainer preview"></a> |
+| 52-second explainer. Watch what happens when the model retrieves an outdated museum guide. | 7-second preview. Follow a request from the browser and a response from the server. |
+| [Open or download the RAG reel](docs/readme/rag-demo.mp4) | [Open or download the HTTP reel](docs/readme/http-demo.mp4) |
+
+## Run it locally
+
+The included demos run on Linux with Node.js 24, npm, Python 3.12, Chromium, FFmpeg and ffprobe. They use bundled demo narration.
+
+~~~sh
+git clone https://github.com/tarun5004/ReelsMakerStudio.git
+cd ReelsMakerStudio
 bash scripts/setup.sh
 npm run smoke
 npm run rag
-python3 scripts/audit_reel.py out/rag.mp4
-```
+~~~
 
-The smoke test writes a single frame to `out/test.png`. The portrait preview is `out/rag.mp4`. The audit checks media metadata, captions, timing and black frames, then produces review sheets in `rag/`. Check the sheets and listen to the video before accepting it. Move previous outputs aside before repeating commands. Use `npm run landscape` for a wide draft and `npm run cover` for the cover.
+Open **`out/rag.mp4`**. For the HTTP demo, run **`npm run preview`** and open **`preview.mp4`**. The smoke test writes **`out/test.png`**.
 
-The included synthetic narration makes preview rendering independent of AI APIs and model downloads. No account or credentials are needed. Check [Remotion’s license](https://www.remotion.dev/license) before commercial use. This repository grants no separate open-source license.
+<details>
+<summary><strong>Import your own voice note, video, script or topic</strong></summary>
 
-## Where to start
+Set up the speech tools on Linux. This needs Python with venv, curl and sha256sum, and downloads model weights.
 
-| Path | Purpose |
-|---|---|
-| [AGENTS.md](AGENTS.md) | Instructions for Codex and other assistants |
-| [CLAUDE.md](CLAUDE.md) | Claude Code entry point |
-| [Production guide](docs/AI_GUIDE.md) | Decisions, boundaries and review procedure |
-| [Scene format](docs/SCENE_SCHEMA.md) | Timeline fields and timing |
-| [Visual system](docs/DESIGN_SYSTEM.md) | Color, layout and type |
-| [Storyboard](rag/storyboard.md) | Timed explanation |
-| [Dialogue](rag/script.txt) and [captions](rag/captions.srt) | Narration and subtitle text |
-| `src/` | React compositions, shared SVG artwork and timeline |
-| `scripts/` | Setup, rendering and checks |
-| `public/` | Assets served to the renderer |
-
-For assistants without automatic instruction loading, paste this request.
-
-> Read AGENTS.md and docs/AI_GUIDE.md first. Inspect the current implementation, follow the setup checks and produce a reviewed preview for my input. Keep my original media private and report limitations.
-
-
-## Produce a new lesson
-
-This public repository includes intake, local Whisper transcription, Kokoro narration, word alignment, audio processing, Remotion compositions and review tools. The AI assistant performs research, pronunciation review and the creative work of designing a director for a new topic. The CLI cannot browse Instagram or verify that research was actually done.
-
-Start with the Node setup above. Install Python 3.12 with venv, curl and sha256sum on Linux. Model setup downloads public weights, verifies checksums and leaves them outside Git.
-
-```sh
+~~~sh
 bash scripts/setup-speech.sh
-.venv/bin/python scripts/studio.py topic "RAG kaise kaam karta hai?"
+~~~
+
+Choose one input command and replace the sample path or topic.
+
+~~~sh
+.venv/bin/python scripts/studio.py voice /path/to/note.wav
+.venv/bin/python scripts/studio.py camera /path/to/source.mp4
 .venv/bin/python scripts/studio.py script examples/hinglish.txt
-.venv/bin/python scripts/studio.py voice public/sample.wav
-# Replace this with your own file
-.venv/bin/python scripts/studio.py camera /path/to/talk.mp4
-```
+.venv/bin/python scripts/studio.py topic "How does a browser load a page?"
+~~~
 
-Pick one mode. First intake intentionally stops with “Research pending” and prints the ignored job directory. The assistant reviews the transcript or topic, searches Instagram and Google and fills research.json. See [research procedure](docs/RESEARCH.md). For topics, write script.txt there. For supplied scripts, edit only the job copy if adapting to Hinglish. Use A: and B: lines under 29 seconds. Repeat the same command after research. Use the optional --english switch only on explicit instruction. Generated jobs include transcript.txt, voice.wav, turns.json, aligned.json and captions.srt. For real recordings the original audio and raw transcript stay local, with a Roman display transcript and word timings. Review spellings and check naturalness by ear.
+First intake can stop at **Research pending** and print a private job folder. Ask your assistant to finish the checks there and rerun the command. The pipeline prepares the audio and timing files. The assistant creates the storyboard and animation for your specific input.
 
-## Repository map
+</details>
 
-- [Handoff](docs/HANDOFF.md) and [production checklist](docs/QUALITY_CHECKLIST.md)
-- [Reusable animations](docs/ANIMATION_LIBRARY.md), [voice options](docs/VOICE_PROVIDERS.md), [public research](docs/TREND_RESEARCH.md), [measurement template](docs/analytics.csv)
-- scripts/audio.sh optionally denoises, trims pauses and ducks a licensed audio bed. Realign after edits. Do not cut camera audio separately.
-- scripts/board.py and scripts/audit_reel.py are specific to the RAG fixture. Copy and adapt them per lesson. The earlier HTTP example uses npm run preview and npm run wide.
-- [Remotion agent skills](https://github.com/remotion-dev/skills) are optional. Run npx remotion skills add to install the official collection if needed. Project skills live under .agents/skills.
-- [RAG QA](rag/QA.md) documents the historical preview. Rerun tests for any new revision. Python tests use python3 -m unittest discover tests.
+<details>
+<summary><strong>Choose a rendering method and check your output</strong></summary>
 
-Never commit private media, environment files or generated user transcripts. Use the ignored private directory. Review all staged files. Production jobs are separate from the public example fixtures.
+- **Remotion** is included for diagrams, interface states, typography and timing.
+- **Blender** is optional for original 3D objects, exploded views and camera moves. Install it if the reel needs those shots. The assistant can use 2.5D when Blender is unavailable.
+- **Review** the opening, subject changes and the ending. For the RAG fixture, run `python3 scripts/audit_reel.py out/rag.mp4`. For other reels, use the [production checklist](docs/QUALITY_CHECKLIST.md).
+
+</details>
+
+## How the assistant knows what to do
+
+| File | What it tells the assistant |
+| --- | --- |
+| [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md) | Where to start and which project rules to follow |
+| [Voice-only motion skill](.agents/skills/voice-only-motion-reels/SKILL.md) | How to turn spoken cues into original, visible actions and review the result |
+| [Production workflow](docs/WORKFLOW.md) | How to go from intake to a checked export |
+| [Research](docs/RESEARCH.md) and [language rules](docs/LANGUAGE.md) | When to look things up and how to handle English and Hinglish |
+| [Scene format](docs/SCENE_SCHEMA.md) and [animation library](docs/ANIMATION_LIBRARY.md) | How to build timelines and reuse motion techniques |
+
+Keep personal recordings, private references and unpublished renders out of Git. The repo currently has no separate open-source license. Check the [Remotion license](https://www.remotion.dev/license) before commercial use.
